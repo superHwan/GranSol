@@ -1,0 +1,633 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A481C2DA306238CD0086C769 /* FlyPayments in Frameworks */ = {isa = PBXBuildFile; productRef = A481C2D9306238CD0086C769 /* FlyPayments */; };
+		A4FBCBC4305BDB4500506DD4 /* RemoteData in Frameworks */ = {isa = PBXBuildFile; productRef = A4FBCBC3305BDB4500506DD4 /* RemoteData */; };
+		A4FBCBC7305BDB5900506DD4 /* RemoteData in Frameworks */ = {isa = PBXBuildFile; productRef = A4FBCBC6305BDB5900506DD4 /* RemoteData */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A4F94D413058F23300F33D55 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A4F94D2B3058F23200F33D55 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A4F94D323058F23200F33D55;
+			remoteInfo = GranSol;
+		};
+		A4F94D4B3058F23300F33D55 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A4F94D2B3058F23200F33D55 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A4F94D323058F23200F33D55;
+			remoteInfo = GranSol;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A4F94D333058F23200F33D55 /* GranSol.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GranSol.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A4F94D403058F23300F33D55 /* GranSolTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GranSolTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A4F94D4A3058F23300F33D55 /* GranSolUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GranSolUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A4F94D353058F23200F33D55 /* GranSol */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GranSol;
+			sourceTree = "<group>";
+		};
+		A4F94D433058F23300F33D55 /* GranSolTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GranSolTests;
+			sourceTree = "<group>";
+		};
+		A4F94D4D3058F23300F33D55 /* GranSolUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GranSolUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A4F94D303058F23200F33D55 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A4FBCBC4305BDB4500506DD4 /* RemoteData in Frameworks */,
+				A481C2DA306238CD0086C769 /* FlyPayments in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A4F94D3D3058F23300F33D55 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A4FBCBC7305BDB5900506DD4 /* RemoteData in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A4F94D473058F23300F33D55 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A4F94D2A3058F23200F33D55 = {
+			isa = PBXGroup;
+			children = (
+				A4F94D353058F23200F33D55 /* GranSol */,
+				A4F94D433058F23300F33D55 /* GranSolTests */,
+				A4F94D4D3058F23300F33D55 /* GranSolUITests */,
+				A4FBCBC5305BDB5900506DD4 /* Frameworks */,
+				A4F94D343058F23200F33D55 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A4F94D343058F23200F33D55 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A4F94D333058F23200F33D55 /* GranSol.app */,
+				A4F94D403058F23300F33D55 /* GranSolTests.xctest */,
+				A4F94D4A3058F23300F33D55 /* GranSolUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A4FBCBC5305BDB5900506DD4 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A4F94D323058F23200F33D55 /* GranSol */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A4F94D543058F23300F33D55 /* Build configuration list for PBXNativeTarget "GranSol" */;
+			buildPhases = (
+				A4F94D2F3058F23200F33D55 /* Sources */,
+				A4F94D303058F23200F33D55 /* Frameworks */,
+				A4F94D313058F23200F33D55 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A4F94D353058F23200F33D55 /* GranSol */,
+			);
+			name = GranSol;
+			packageProductDependencies = (
+				A4FBCBC3305BDB4500506DD4 /* RemoteData */,
+				A481C2D9306238CD0086C769 /* FlyPayments */,
+			);
+			productName = GranSol;
+			productReference = A4F94D333058F23200F33D55 /* GranSol.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A4F94D3F3058F23300F33D55 /* GranSolTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A4F94D573058F23300F33D55 /* Build configuration list for PBXNativeTarget "GranSolTests" */;
+			buildPhases = (
+				A4F94D3C3058F23300F33D55 /* Sources */,
+				A4F94D3D3058F23300F33D55 /* Frameworks */,
+				A4F94D3E3058F23300F33D55 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A4F94D423058F23300F33D55 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A4F94D433058F23300F33D55 /* GranSolTests */,
+			);
+			name = GranSolTests;
+			packageProductDependencies = (
+				A4FBCBC6305BDB5900506DD4 /* RemoteData */,
+			);
+			productName = GranSolTests;
+			productReference = A4F94D403058F23300F33D55 /* GranSolTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A4F94D493058F23300F33D55 /* GranSolUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A4F94D5A3058F23300F33D55 /* Build configuration list for PBXNativeTarget "GranSolUITests" */;
+			buildPhases = (
+				A4F94D463058F23300F33D55 /* Sources */,
+				A4F94D473058F23300F33D55 /* Frameworks */,
+				A4F94D483058F23300F33D55 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A4F94D4C3058F23300F33D55 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A4F94D4D3058F23300F33D55 /* GranSolUITests */,
+			);
+			name = GranSolUITests;
+			packageProductDependencies = (
+			);
+			productName = GranSolUITests;
+			productReference = A4F94D4A3058F23300F33D55 /* GranSolUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A4F94D2B3058F23200F33D55 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2660;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					A4F94D323058F23200F33D55 = {
+						CreatedOnToolsVersion = 26.6;
+					};
+					A4F94D3F3058F23300F33D55 = {
+						CreatedOnToolsVersion = 26.6;
+						LastSwiftMigration = 2660;
+						TestTargetID = A4F94D323058F23200F33D55;
+					};
+					A4F94D493058F23300F33D55 = {
+						CreatedOnToolsVersion = 26.6;
+						TestTargetID = A4F94D323058F23200F33D55;
+					};
+				};
+			};
+			buildConfigurationList = A4F94D2E3058F23200F33D55 /* Build configuration list for PBXProject "GranSol" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A4F94D2A3058F23200F33D55;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A4FBCBC2305BDB4500506DD4 /* XCLocalSwiftPackageReference "../RemoteData" */,
+				A481C2D8306238CD0086C769 /* XCLocalSwiftPackageReference "../FlyPayments" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A4F94D343058F23200F33D55 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A4F94D323058F23200F33D55 /* GranSol */,
+				A4F94D3F3058F23300F33D55 /* GranSolTests */,
+				A4F94D493058F23300F33D55 /* GranSolUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A4F94D313058F23200F33D55 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A4F94D3E3058F23300F33D55 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A4F94D483058F23300F33D55 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A4F94D2F3058F23200F33D55 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A4F94D3C3058F23300F33D55 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A4F94D463058F23300F33D55 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A4F94D423058F23300F33D55 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A4F94D323058F23200F33D55 /* GranSol */;
+			targetProxy = A4F94D413058F23300F33D55 /* PBXContainerItemProxy */;
+		};
+		A4F94D4C3058F23300F33D55 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A4F94D323058F23200F33D55 /* GranSol */;
+			targetProxy = A4F94D4B3058F23300F33D55 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A4F94D523058F23300F33D55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A4F94D533058F23300F33D55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A4F94D553058F23300F33D55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Sanny.GranSol;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A4F94D563058F23300F33D55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Sanny.GranSol;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A4F94D583058F23300F33D55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Sanny.GranSolTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GranSol.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GranSol";
+			};
+			name = Debug;
+		};
+		A4F94D593058F23300F33D55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Sanny.GranSolTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GranSol.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GranSol";
+			};
+			name = Release;
+		};
+		A4F94D5B3058F23300F33D55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Sanny.GranSolUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GranSol;
+			};
+			name = Debug;
+		};
+		A4F94D5C3058F23300F33D55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Sanny.GranSolUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GranSol;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A4F94D2E3058F23200F33D55 /* Build configuration list for PBXProject "GranSol" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A4F94D523058F23300F33D55 /* Debug */,
+				A4F94D533058F23300F33D55 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A4F94D543058F23300F33D55 /* Build configuration list for PBXNativeTarget "GranSol" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A4F94D553058F23300F33D55 /* Debug */,
+				A4F94D563058F23300F33D55 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A4F94D573058F23300F33D55 /* Build configuration list for PBXNativeTarget "GranSolTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A4F94D583058F23300F33D55 /* Debug */,
+				A4F94D593058F23300F33D55 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A4F94D5A3058F23300F33D55 /* Build configuration list for PBXNativeTarget "GranSolUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A4F94D5B3058F23300F33D55 /* Debug */,
+				A4F94D5C3058F23300F33D55 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A481C2D8306238CD0086C769 /* XCLocalSwiftPackageReference "../FlyPayments" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../FlyPayments;
+		};
+		A4FBCBC2305BDB4500506DD4 /* XCLocalSwiftPackageReference "../RemoteData" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../RemoteData;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A481C2D9306238CD0086C769 /* FlyPayments */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FlyPayments;
+		};
+		A4FBCBC3305BDB4500506DD4 /* RemoteData */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RemoteData;
+		};
+		A4FBCBC6305BDB5900506DD4 /* RemoteData */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RemoteData;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A4F94D2B3058F23200F33D55 /* Project object */;
+}
